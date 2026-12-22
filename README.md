@@ -6,7 +6,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40faceless___creation-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/faceless___creation)
 [![YouTube](https://img.shields.io/badge/YouTube-Faceless%20Creation-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@FacelessCreation)
-[![Website](https://img.shields.io/badge/Website-ESE%20ডাকঘর-0A7EA4?style=flat-square&logo=googlechrome&logoColor=white)](https://ese-resource-hub.pages.dev)
+[![Website](https://img.shields.io/badge/Website-ESE%20Junction-0A7EA4?style=flat-square&logo=googlechrome&logoColor=white)](https://ese-junction.pages.dev)
 
 </div>
 
@@ -14,27 +14,33 @@
 
 ## About Me
 
-I'm **Abdullah Al Labib**, a student of **Environmental Science and Engineering (ESE)** at **BUTEX** (Bangladesh University of Textiles), based in Dhaka, Bangladesh.
+I'm **Abdullah Al Labib**, a student of **Environmental Science and Engineering (ESE)** at **BUTEX** (Bangladesh University of Textiles), Batch 49, currently in Level 2 Term 2, based in Dhaka, Bangladesh.
 
 I build practical tools for students, learn offensive cyber security hands-on in my own lab, and teach what I learn through short, visual, beginner-friendly content. My work sits at the intersection of **environmental engineering, the web, Linux, and security**.
 
-- 🎓 Studying Environmental Science & Engineering at BUTEX
-- 🛡️ Learning offensive security — reconnaissance, web security, and Linux, lab-first
-- 🎬 Creating cyber-security reels and Linux lessons as **Faceless Creation**
-- 🌐 Building and running **ESE ডাকঘর**, an academic resource hub for ESE students
+- 🎓 Studying Environmental Science & Engineering at BUTEX (Batch 49, Level 2 Term 2)
+- 🛡️ Following a structured pentesting learning roadmap — networking, Linux, web security and reconnaissance, lab-first and permission-only — working toward a pentesting / red-team role by October 2027
+- 🎬 Creating daily cyber-security reels and a Linux beginner-to-advanced series as **Faceless Creation**
+- 🌐 Building and running **ESE Junction**, an academic resource hub for ESE students
+- 📖 Running **গল্পে চব্বিশ বাই আট**, a Bengali storytelling page
 - 🧑‍🏫 Tutoring and teaching students on the side
 
 ## Featured Projects
 
-### 📬 ESE ডাকঘর — Academic Resource Hub
-**[ese-resource-hub.pages.dev](https://ese-resource-hub.pages.dev)**
+### 📬 ESE Junction — Academic Resource Hub
+**[ese-junction.pages.dev](https://ese-junction.pages.dev)**
 
-A free academic resource platform for BUTEX ESE students — notes, slides, lab reports and syllabus materials organised by level and term, with login-free downloads, reviewed uploads, a syllabus tracker, and student/faculty profiles. Built with HTML, CSS, JavaScript, Cloudflare Pages/Workers/R2, and Supabase.
+A free academic resource platform for BUTEX ESE students — notes, slides, lab reports and syllabus materials organised by level and term, with login-free downloads of approved resources, reviewed uploads, a syllabus tracker, and student/faculty profiles in ESE Junction. Built with HTML, CSS, JavaScript, Cloudflare Pages/Workers/R2, and Supabase.
 
 ### 🎬 Faceless Creation — Cyber Security Content
 **[Instagram @faceless___creation](https://instagram.com/faceless___creation) · [YouTube](https://www.youtube.com/@FacelessCreation)**
 
-Short-form offensive-security explainers (buffer overflows, web attacks, defence checklists) and a beginner-to-advanced Linux series — motion graphics built entirely in code with Remotion, FFmpeg, and Node.js.
+Daily short-form offensive-security explainers (web attacks, defence checklists, security concepts) on Instagram and YouTube Shorts, plus a 20-lesson Linux beginner-to-advanced series — motion graphics built entirely in code with Remotion, FFmpeg, and Node.js.
+
+### 📖 গল্পে চব্বিশ বাই আট — Bengali Storytelling
+**[Facebook @golpe24by8](https://facebook.com/golpe24by8)**
+
+Bengali story videos, written and produced as short narrative episodes.
 
 ## Tech Stack
 
@@ -51,15 +57,16 @@ Short-form offensive-security explainers (buffer overflows, web attacks, defence
 
 ## Currently
 
-- 🔭 Growing **ESE ডাকঘর** with more level/term materials and student profiles
-- 🌱 Going deeper into offensive security and Linux system administration
-- 🎥 Publishing cyber-security reels and Linux lessons every week
+- 🔭 Growing **ESE Junction** with more level/term materials, class resources and student profiles
+- 🌱 Working through my pentesting roadmap — networking fundamentals now, then Linux and web security in depth
+- 🎥 Publishing a cyber-security reel every day and continuing the Linux series
 
 ## Connect
 
 - 📸 Instagram: [@faceless___creation](https://instagram.com/faceless___creation)
 - ▶️ YouTube: [Faceless Creation](https://www.youtube.com/@FacelessCreation)
-- 🌐 Website: [ese-resource-hub.pages.dev](https://ese-resource-hub.pages.dev)
+- 🌐 Website: [ese-junction.pages.dev](https://ese-junction.pages.dev)
+- 📖 Facebook: [গল্পে চব্বিশ বাই আট](https://facebook.com/golpe24by8)
 
 ---
 
