@@ -22,7 +22,6 @@ I build practical tools for students, learn offensive cyber security hands-on in
 - 🛡️ Following a structured pentesting learning roadmap — networking, Linux, web security and reconnaissance, lab-first and permission-only — working toward a pentesting / red-team role by October 2027
 - 🎬 Creating daily cyber-security reels and a Linux beginner-to-advanced series as **Faceless Creation**
 - 🌐 Building and running **ESE Junction**, an academic resource hub for ESE students
-- 📖 Running **গল্পে চব্বিশ বাই আট**, a Bengali storytelling page
 - 🧑‍🏫 Tutoring and teaching students on the side
 
 ## Featured Projects
@@ -32,6 +31,12 @@ I build practical tools for students, learn offensive cyber security hands-on in
 **[github.com/abdullahallabib/facebook-friend-list-manager](https://github.com/abdullahallabib/facebook-friend-list-manager)**
 
 Read-only Chrome extension that tracks added and removed-or-deactivated Facebook friends locally with daily auto-scan. Never unfriends anyone, and data stays in your browser. Not affiliated with Facebook/Meta.
+
+### 👥 Friend Request Without Follow — Chrome & Firefox Extension
+
+**[github.com/abdullahallabib/friend-request-without-follow](https://github.com/abdullahallabib/friend-request-without-follow)**
+
+Send a Facebook friend request yourself and automatically unfollow right after, so the request stays but the follow does not. Works from profiles and People You May Know; Chrome build on the main branch, Firefox build on the firefox branch. Never sends requests, cancels requests or unfriends anyone.
 
 ### 📬 ESE Junction — Academic Resource Hub
 **[ese-junction.pages.dev](https://ese-junction.pages.dev)**
@@ -43,10 +48,7 @@ A free academic resource platform for BUTEX ESE students — notes, slides, lab 
 
 Daily short-form offensive-security explainers (web attacks, defence checklists, security concepts) on Instagram and YouTube Shorts, plus a 20-lesson Linux beginner-to-advanced series — motion graphics built entirely in code with Remotion, FFmpeg, and Node.js.
 
-### 📖 গল্পে চব্বিশ বাই আট — Bengali Storytelling
-**[Facebook @golpe24by8](https://facebook.com/golpe24by8)**
 
-Bengali story videos, written and produced as short narrative episodes.
 
 ## Tech Stack
 
@@ -72,7 +74,6 @@ Bengali story videos, written and produced as short narrative episodes.
 - 📸 Instagram: [@faceless___creation](https://instagram.com/faceless___creation)
 - ▶️ YouTube: [Faceless Creation](https://www.youtube.com/@FacelessCreation)
 - 🌐 Website: [ese-junction.pages.dev](https://ese-junction.pages.dev)
-- 📖 Facebook: [গল্পে চব্বিশ বাই আট](https://facebook.com/golpe24by8)
 
 ---
 
