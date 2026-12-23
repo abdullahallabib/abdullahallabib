@@ -27,6 +27,12 @@ I build practical tools for students, learn offensive cyber security hands-on in
 
 ## Featured Projects
 
+### 👥 Facebook Friend List Manager — Chrome Extension
+
+**[github.com/abdullahallabib/facebook-friend-list-manager](https://github.com/abdullahallabib/facebook-friend-list-manager)**
+
+Read-only Chrome extension that tracks added and removed-or-deactivated Facebook friends locally with daily auto-scan. Never unfriends anyone, and data stays in your browser. Not affiliated with Facebook/Meta.
+
 ### 📬 ESE Junction — Academic Resource Hub
 **[ese-junction.pages.dev](https://ese-junction.pages.dev)**
 
