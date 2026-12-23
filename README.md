@@ -39,6 +39,12 @@ Read-only Chrome extension that tracks added and removed-or-deactivated Facebook
 
 Send a Facebook friend request yourself and automatically unfollow right after, so the request stays but the follow does not. Works from profiles and People You May Know; Chrome build on the main branch, Firefox build on the firefox branch. Never sends requests, cancels requests or unfriends anyone.
 
+### 🎞️ Reels Tracker — Chrome Extension
+
+**[github.com/abdullahallabib/reels-tracker](https://github.com/abdullahallabib/reels-tracker)**
+
+Chrome extension that tracks Facebook Reels, Instagram Reels and YouTube Shorts time and count, plus YouTube normal video watch time. All data stays in your browser.
+
 ### 📬 ESE Junction — Academic Resource Hub
 **[ese-junction.pages.dev](https://ese-junction.pages.dev)**
 
