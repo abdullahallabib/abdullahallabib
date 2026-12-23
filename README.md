@@ -7,6 +7,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%40faceless___creation-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/faceless___creation)
 [![YouTube](https://img.shields.io/badge/YouTube-Faceless%20Creation-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@FacelessCreation)
 [![Website](https://img.shields.io/badge/Website-ESE%20Junction-0A7EA4?style=flat-square&logo=googlechrome&logoColor=white)](https://ese-junction.pages.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-al-labib/)
 
 </div>
 
@@ -74,6 +75,7 @@ Daily short-form offensive-security explainers (web attacks, defence checklists,
 - 📸 Instagram: [@faceless___creation](https://instagram.com/faceless___creation)
 - ▶️ YouTube: [Faceless Creation](https://www.youtube.com/@FacelessCreation)
 - 🌐 Website: [ese-junction.pages.dev](https://ese-junction.pages.dev)
+-  LinkedIn: [Abdullah Al Labib](https://www.linkedin.com/in/abdullah-al-labib/)
 
 ---
 
